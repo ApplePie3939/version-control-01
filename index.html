@@ -2,12 +2,13 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>自己紹介</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- ここにヘッダーを追加（実習①） -->
-  <h1>山田 さくら</h1>
+  <h1 id="top" tabindex="-1">山田 さくら</h1>
   <p class="en">Sakura Yamada</p>
   <h2>1. 自己紹介</h2>
   <p>新潟出身。専門学校でITを専攻。</p>
@@ -15,6 +16,9 @@
   <ul><li>読書</li><li>スポーツ観戦</li></ul>
   <h2>3. 今学んでいること</h2>
   <ul><li>GitとGitHub</li><li>HTML</li></ul>
-  <!-- ここにフッターを追加（実習②） -->
+  <footer class="site-footer">
+    <span>山田 さくら</span>
+    <a href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a>
+  </footer>
 </body>
 </html>

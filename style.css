@@ -16,3 +16,26 @@ h2 {
 .en {
   color: #2e7d6b;
 }
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px 16px;
+  margin-top: 32px;
+  padding-top: 12px;
+  border-top: 2px solid #f5b942;
+}
+.site-footer a {
+  color: #2e7a6b;
+  text-decoration: underline;
+}
+.site-footer a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+@media (max-width: 480px) {
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
