@@ -5,7 +5,7 @@ HTML と CSS で自己紹介ページと学習記録ページを作り、Git で
 - [自己紹介ページ](index.html)
 - [学習記録ページ](learning.html)
 
-**公開ページ：**https://applepie3939.github.io/version-control-01/
+**公開ページ：** https://applepie3939.github.io/version-control-01/
 
 ## 使ったコマンド
 
